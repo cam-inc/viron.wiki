@@ -40,10 +40,10 @@ $ git push origin develop
 $ npm run release:latest
 ```
 
----
+---------------------
 
 
-### swagger-client(swagger-js) ビルド手順
+### NOTE: swagger-client(swagger-js) ビルド手順
 
 3.xのビルド済ファイルが存在しないので、手動でビルドしてdist/swagger-client.jsに配置する。
 
