@@ -39,3 +39,21 @@ $ npm version [major|minor|patch]
 $ git push origin develop
 $ npm run release:latest
 ```
+
+---
+
+
+### swagger-client(swagger-js) ビルド手順
+
+3.xのビルド済ファイルが存在しないので、手動でビルドしてdist/swagger-client.jsに配置する。
+
+node.js v0.6で下記の作業はする必要がある
+
+
+```
+$ git clone https://github.com/swagger-api/swagger-js
+$ swagger-js
+$ npm install
+$ npm run build-bundle
+$ ls browser/swagger-client.js
+```
