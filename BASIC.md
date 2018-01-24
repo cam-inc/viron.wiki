@@ -1,0 +1,41 @@
+## How to Setup
+
+```
+$ git clone git@github.com:cam-inc/viron.git
+$ cd viron
+$ npm install .
+```
+
+## How to Develop
+
+```
+$ cd path/to/viron/local/repository
+$ npm run dev
+```
+
+[https://localhost:8080](https://localhost:8080)にアクセス。
+
+## How to Build
+
+```
+$ cd path/to/viron/local/repository
+$ npm run build
+```
+
+`dist`配下に生成物が展開されます。
+
+## How to Release
+権限も持つGitHubアカウントのみがリリース作業を行えます。まず、テスト公開します。
+
+```
+$ cd path/to/viron/local/repository
+$ npm run release:beta
+```
+
+[ここ](https://cam-inc.github.io/viron/beta)にアクセスして動作確認。問題なければ本番公開を行います。
+
+```
+$ npm version [major|minor|patch]
+$ git push origin develop
+$ npm run release:latest
+```
