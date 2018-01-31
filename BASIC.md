@@ -25,7 +25,7 @@ $ cd path/to/viron/local/repository
 $ cd demo
 ```
 
-[demoセットアップ](https://github.com/cam-inc/viron/tree/develop/demo)を行う。
+[demo](https://github.com/cam-inc/viron/tree/develop/demo#start-on-docker)を　参考にして`.env`を作成する。`.env`ファイル内の値はチームメンバーに聞いて下さい。
 
 ```
 $ npm run dressup
