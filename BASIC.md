@@ -15,6 +15,25 @@ $ npm run dev
 
 [https://localhost:8080](https://localhost:8080)にアクセス。
 
+## How to Develop(with static server separated)
+
+シェルを2つ(A and B)起動し、
+
+Aにて
+```
+$ cd path/to/viron/local/repository
+$ cd demo
+$ npm run dressup
+```
+
+Bにて
+```
+$ cd path/to/viron/local/repository
+$ npm run start
+```
+
+[https://localhost:8080](https://localhost:8080)にアクセス。
+
 ## How to Build
 
 ```
