@@ -23,6 +23,11 @@ Aにて
 ```
 $ cd path/to/viron/local/repository
 $ cd demo
+```
+
+[demoセットアップ](https://github.com/cam-inc/viron/tree/develop/demo)を行う。
+
+```
 $ npm run dressup
 ```
 
